@@ -1,0 +1,9 @@
+{
+  "meta": {
+    "title": "An error has occurred",
+    "subtitle": "Oops... It seems you've run into a problem!"
+  },
+  "title": "An error has occurred",
+  "description": "Please contact us if the problem persists.",
+  "button-text": "Return to home page?"
+}
